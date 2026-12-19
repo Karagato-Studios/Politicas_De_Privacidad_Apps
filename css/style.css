@@ -479,6 +479,16 @@ a:hover {
   fill: #fff;
 }
 
+.app-logo-tabla-periodica {
+  background: linear-gradient(135deg, #14b8a6, #0284c7);
+}
+
+.app-logo-tabla-periodica svg {
+  width: 34px;
+  height: 34px;
+  fill: #fff;
+}
+
 .app-title {
   font-size: 1.4rem;
   font-weight: 700;
